@@ -1,5 +1,5 @@
 /libdicom-*
 /uthash-*
-/libjxl-0.11.1/
+/libjxl-*/
 
 /packagecache
