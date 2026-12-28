@@ -29,6 +29,8 @@ cmake_opts.add_cmake_defines({
   'JPEGXL_ENABLE_MANPAGES': false,
   'JPEGXL_ENABLE_DOXYGEN': false,
   'JPEGXL_ENABLE_PLUGINS': false,
+  # Only used by the tools; its CMakeLists needs CMake >= 3.22 (Bullseye has 3.18).
+  'JPEGXL_ENABLE_SJPEG': false,
 
   # Not needed for OpenSlide.
   'JPEGXL_ENABLE_JNI': false,
